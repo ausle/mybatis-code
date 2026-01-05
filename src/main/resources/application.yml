@@ -1,0 +1,11 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: asule-springboot
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: qwerty
+    url: jdbc:mysql://192.168.0.200:3306/study_sql?useSSL=true&useUnicode=true&characterEncoding=UTF-8
+    type: com.alibaba.druid.pool.DruidDataSource
